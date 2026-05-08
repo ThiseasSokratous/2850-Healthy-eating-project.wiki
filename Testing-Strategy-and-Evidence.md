@@ -142,10 +142,11 @@ The tests checked that:
 - a client can remove a recipe from favourites
 - one user's favourites do not affect another user's favourites list
 
+Evidence of unit tests passing: [TestsPassing.pdf](https://github.com/user-attachments/files/27521595/TestsPassing.pdf)
+
 This testing links to the recipe features used by clients such as Chloe and Balthazar.
 
 It supports the requirement that users should be able to view, save, and interact with recipes.
-[TestsPassing.pdf](https://github.com/user-attachments/files/27521595/TestsPassing.pdf)
 ---
 
 7. Chat Service Testing
