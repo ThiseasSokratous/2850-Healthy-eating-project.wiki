@@ -305,6 +305,7 @@ The evidence includes:
 - before and after UI comparison
 - evidence of WCAG-related accessibility review
 - brief UX testing of the old and revamped UI shows marked improvement in clients page navigation speed
+
 [ui.pdf](https://github.com/user-attachments/files/27511767/ui.pdf)
 [UI after.pdf](https://github.com/user-attachments/files/27511776/UI.after.pdf)
 [UI_and_UX_Design_Full_for_Wiki.pdf](https://github.com/user-attachments/files/27511772/UI_and_UX_Design_Full_for_Wiki.pdf)
