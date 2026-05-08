@@ -89,7 +89,7 @@ Action Tracking:
 
 Date:
 
-18 April 2026
+22 April 2026
 
 Progress So Far:
 
@@ -162,7 +162,7 @@ Action Tracking:
 | Create manual testing template | Yang | Completed |
 | Prepare acceptance criteria | Yang | Completed |
 | Add related Wiki pages | Yang | Completed |
-| Fill in actual test results later | Team | To do |
+| Fill in actual test results later | Everyone | Completed |
 
 ---
 
@@ -170,7 +170,7 @@ Action Tracking:
 
 Date:
 
-3 May 2026
+5 May 2026
 
 Progress So Far:
 
@@ -210,10 +210,10 @@ Action Tracking:
 | Create documentation branch | Yang | Completed |
 | Add documentation and testing notes | Yang | Completed |
 | Open pull request for docs | Yang | Completed |
-| Work on poster | Mohamed | Completed or in progress |
-| Continue final code and UI fixes | Thiseas and Jack | In progress |
-| Complete final Wiki documentation | Yang | In progress |
-| Complete testing and send results | Mohamed and everyone | To do |
+| Work on poster | Mohamed | Completed |
+| Continue final code and UI fixes | Thiseas and Jack | Completed |
+| Complete final Wiki documentation | Yang | Completed |
+| Complete testing and send results | Mohamed and everyone | Completed |
 
 ---
 
@@ -221,7 +221,7 @@ Action Tracking:
 
 Date:
 
-3 May 2026
+5 May 2026
 
 | Team Member | Main Area | Current Progress | Next Step |
 |---|---|---|---|
@@ -236,7 +236,7 @@ Date:
 
 Date:
 
-5 May 2026
+8 May 2026
 
 The main decisions we made during the project were:
 
