@@ -133,7 +133,10 @@ The tests also helped show that different parts of the system were kept separate
 
 The rating and favourite tests checked whether recipe interaction features worked correctly.
 
-The tests checked that:
+The tests checked th
+[TestsPassing.pdf](https://github.com/user-attachments/files/27521584/TestsPassing.pdf)
+[TestsPassing.pdf](https://github.com/user-attachments/files/27521584/TestsPassing.pdf)
+at:
 
 - a client can add a valid rating to a recipe
 - rating the same recipe again updates the existing rating instead of creating a duplicate
@@ -145,7 +148,7 @@ The tests checked that:
 This testing links to the recipe features used by clients such as Chloe and Balthazar.
 
 It supports the requirement that users should be able to view, save, and interact with recipes.
-
+[TestsPassing.pdf](https://github.com/user-attachments/files/27521595/TestsPassing.pdf)
 ---
 
 7. Chat Service Testing
