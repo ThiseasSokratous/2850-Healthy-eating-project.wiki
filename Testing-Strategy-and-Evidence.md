@@ -133,10 +133,7 @@ The tests also helped show that different parts of the system were kept separate
 
 The rating and favourite tests checked whether recipe interaction features worked correctly.
 
-The tests checked th
-[TestsPassing.pdf](https://github.com/user-attachments/files/27521584/TestsPassing.pdf)
-[TestsPassing.pdf](https://github.com/user-attachments/files/27521584/TestsPassing.pdf)
-at:
+The tests checked that:
 
 - a client can add a valid rating to a recipe
 - rating the same recipe again updates the existing rating instead of creating a duplicate
