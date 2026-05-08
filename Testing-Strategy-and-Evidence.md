@@ -118,6 +118,10 @@ The unit tests covered several key areas of the project:
 | ChatServiceTest | Messaging between clients and nutritionists | Checked that messages are saved with the correct sender and text, conversations are returned in chronological order, and nutritionists can see clients who have messaged them. |
 | MacroTargetAndRecommendationServiceTest | Macro targets and recipe recommendations | Checked that nutritionists can set and update macro targets, targets stay separate between clients, and recipe recommendations only appear for the correct client. |
 | DeleteAccountIntegrationTest | Account deletion and user relationships | Checked that deleting a nutritionist removes that account but does not delete linked client accounts, and that the client is safely unlinked. |
+| UserServiceTest | User registration, login, and account management | Checked that new users can register, duplicate usernames are rejected, login works with correct credentials and fails with wrong ones, clients can be linked to nutritionists, and deleting a nutritionist unlinks their clients without deleting them. |
+| RecipeServiceTest | Recipe creation, visibility, deletion, and filtering | Checked that recipes are saved with all fields, clients can only see public recipes, owners can delete their own recipes, and ingredient filtering works case-insensitively. |
+| ProgressServiceTest | Progress entry logging and retrieval | Checked that progress entries are saved with all fields, entries are only returned for the correct user, entries come back in chronological order, entries can be updated, and entries can be deleted. |
+| MealServiceTest | Meal logging, filtering, and management | Checked that meals are saved with all fields, null dates default to today, meals can be filtered by date range and meal type, meals can be updated, and meals can be deleted. |
 
 These tests were useful because they checked important services that support the main user journeys in the system.
 
