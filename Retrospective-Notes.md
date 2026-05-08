@@ -1,6 +1,6 @@
 Retrospective Notes
 
-This page records our project retrospectives for the Good Food & Healthy Eating project.
+This page records our project retrospectives for the Good Food and Healthy Eating project.
 
 The purpose of these retrospectives is to reflect on what went well, what did not go well, what we changed during the project, and what we would improve next time.
 
@@ -25,7 +25,7 @@ What Did Not Go Well:
 
 - Some parts of the project took longer than expected to organise.
 - At first, task ownership was not always clear.
-- Development setup, repository access, and tool setup needed more coordination.
+- Development setup, shared project access, and tool setup needed more coordination.
 - Database planning was more complicated than expected because the system needed to support both the subscriber workflow and the nutritionist workflow.
 - Some planned features, such as automatic recommendations, were more complex than they first appeared.
 
@@ -59,10 +59,10 @@ Date:
 What Went Well:
 
 - By this stage, we had a clearer understanding of the main system features.
-- We reviewed previous commits to understand how the project developed over time.
+- We reviewed earlier project versions to understand how the project developed over time.
 - We completed the main Wiki documentation pages, including Development History, Database Design, User Stories, Personas, Requirements Gathering, and Meeting Notes.
-- We confirmed that the final working code would be checked through the Zolathon repository.
-- We confirmed that the final documentation would be added to the main repository Wiki.
+- We confirmed where the final working project files were being organised.
+- We confirmed that the final documentation would be added to the project Wiki.
 - We completed final testing documentation after the site was tested.
 - We completed the main final submission preparation tasks, including documentation, poster work, testing checks, and final code review.
 
@@ -77,9 +77,10 @@ What Did Not Go Well:
 What We Changed:
 
 - We separated final code checking from final documentation.
-- We used the Zolathon repository to check the final working project.
-- We used the main repository Wiki to store the final documentation.
-- We reviewed previous commits to create a clearer Development History page.
+- We used the final project files to check the working version of the system.
+- We used the project Wiki to store the final documentation.
+- We reviewed earlier project versions to create a clearer Development History page.
+- We changed the Development History page from commit-based sections to development stages.
 - We rewrote the Meeting Notes as progress-focused records instead of chat transcripts.
 - We checked the documentation structure so the Wiki pages matched the final project features.
 
@@ -109,9 +110,10 @@ The main lessons we learned were:
 - Testing should be planned earlier so that the final testing stage is less rushed.
 - Personas and job stories help keep system features connected to real user needs.
 - Database planning needs to be checked carefully because many features depend on stored data.
-- Repository and Wiki permissions should be checked earlier.
+- Shared project access and Wiki access should be checked earlier.
 - Regular short updates help everyone understand current progress and next steps.
 - Final wrap-up work should start earlier and should not be left too close to the deadline.
+- Development history is easier to explain when progress is recorded clearly throughout the project.
 
 ---
 
@@ -122,11 +124,11 @@ For future projects, we would improve the process by:
 - setting clearer responsibilities earlier
 - updating the Wiki throughout the project instead of mainly near the end
 - recording meeting notes and decisions earlier
-- checking repository and Wiki access earlier
+- checking shared project access and Wiki access earlier
 - creating testing records earlier
 - linking tasks more clearly to user stories and acceptance criteria
-- using branches and pull requests more consistently
+- using version control more consistently throughout the project
 - holding more regular short progress checks
-- leaving more time for final wrap-up work, especially Wiki checking, collecting testing results, preparing the poster, and checking submission links
+- leaving more time for final wrap-up work, especially Wiki checking, collecting testing results, preparing the poster, and checking submission materials
 
 These improvements would make the project easier to manage and reduce confusion near the deadline.
