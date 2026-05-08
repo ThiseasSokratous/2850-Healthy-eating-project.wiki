@@ -304,9 +304,12 @@ The evidence includes:
 - WAVE accessibility checking screenshots
 - before and after UI comparison
 - evidence of WCAG-related accessibility review
+[ui.pdf](https://github.com/user-attachments/files/27511767/ui.pdf)
+[UI after.pdf](https://github.com/user-attachments/files/27511776/UI.after.pdf)
+[UI_and_UX_Design_Full_for_Wiki.pdf](https://github.com/user-attachments/files/27511772/UI_and_UX_Design_Full_for_Wiki.pdf)
+[UI FINAL.pdf](https://github.com/user-attachments/files/27511789/UI.FINAL.pdf)
 
 ---
-
 14. Future Improvements
 
 If we continued developing the UI and UX, we would improve it by:
@@ -314,14 +317,10 @@ If we continued developing the UI and UX, we would improve it by:
 - turning the hand-drawn wireframes into cleaner digital wireframes
 - improving the mobile layout
 - adding clearer success and error messages
-- making charts and macro trac
+- making charts and macro tracking more visual
 - improving unread message notifications
 - making recipe recommendations more automatic
 - improving accessibility with clearer labels, larger buttons, and better contrast
-- continuing to use WAVE and WCAG
- checks during future UI changes
+- continuing to use WAVE and WCAG checks during future UI changes
 
 These improvements would make the system more polished and easier to use for both clients and nutritionists.
-[ui.pdf](https://github.com/user-attachments/files/27509803/ui.pdf)
-[UI after.pdf](https://github.com/user-attachments/files/27509805/UI.after.pdf)
-[Handwritten_UI_Wireframes_Transcription.pdf](https://github.com/user-attachments/files/27509873/Handwritten_UI_Wireframes_Transcription.pdf)
