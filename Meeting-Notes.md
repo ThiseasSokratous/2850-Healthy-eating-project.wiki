@@ -57,21 +57,21 @@ Progress So Far:
 - We checked the Java setup and mentioned using `java --version`.
 - We discussed IntelliJ IDEA as the main coding environment.
 - We started confirming the basic environment needed before coding.
-- We also started considering the website interface design and later GitHub repository access.
+- We also started considering the website interface design and shared project file access.
 
 Decisions Made:
 
 - We decided to use Figma for design planning.
 - We decided to use IntelliJ IDEA for coding.
 - We decided to check the Java setup before starting coding.
-- We decided that repository access would need to be confirmed for everyone.
+- We decided that shared project access would need to be confirmed for everyone.
 - We decided that the early design would be used as a reference for the later UI.
 
 Next Steps:
 
 - Check that Java and IntelliJ are working properly.
 - Continue improving the Figma design.
-- Confirm GitHub repository access.
+- Confirm shared project access.
 - Prepare to move into the coding stage.
 
 Action Tracking:
@@ -176,19 +176,17 @@ Progress So Far:
 
 - We discussed that the website had made some progress, but there was still a lot of work to complete.
 - We assigned poster and documentation work.
-- We decided to review previous commits to record which features were added in different versions.
-- We confirmed that the Zolathon repository was the place to check the final working project.
-- We created a docs branch for documentation work.
-- We opened a pull request containing the docs and manual testing notes.
-- We confirmed that Wiki documentation needed to be added under the main repository.
+- We decided to review earlier project versions to record which features were added during development.
+- We confirmed where the final working project files were being organised.
+- We started preparing the documentation files.
+- We confirmed that the project Wiki would be used for final documentation.
 - We started organising Wiki pages such as Development History, Database Design, User Stories, Personas, and Requirements Gathering.
 
 Decisions Made:
 
 - We decided that documentation needed to record feature changes and development history.
-- We decided to review previous commits to organise the Development History.
-- We decided that the final working code would be checked through the Zolathon repository.
-- We decided that the final documentation would be stored in the main repository Wiki.
+- We decided to organise Development History by development stages instead of commit numbers.
+- We decided that final documentation would be stored in the project Wiki.
 - We decided that testing results should only be added after the final site had been properly tested.
 - We decided that responsibilities should be briefly explained in the meeting notes.
 
@@ -200,18 +198,17 @@ Next Steps:
 - Complete the Meeting Notes.
 - Add Testing Results or Testing Strategy once testing results are available.
 - Check that the Wiki pages are clearly organised.
-- Confirm that the final submission links point to the correct repository and Wiki.
+- Confirm that the final submission materials are ready.
 
 Action Tracking:
 
 | Action | Responsible Person | Status |
 |---|---|---|
-| Review previous commits | Yang | Completed |
-| Create documentation branch | Yang | Completed |
+| Review earlier project versions | Yang | Completed |
+| Prepare documentation files | Yang | Completed |
 | Add documentation and testing notes | Yang | Completed |
-| Open pull request for docs | Yang | Completed |
 | Work on poster | Mohamed | Completed |
-| Continue final code and UI fixes | Thiseas and Jack | Completed |
+| Complete final code and UI fixes | Thiseas and Jack | Completed |
 | Complete final Wiki documentation | Yang | Completed |
 | Complete testing and send results | Mohamed and everyone | Completed |
 
@@ -225,10 +222,10 @@ Date:
 
 | Team Member | Main Area | Current Progress | Next Step |
 |---|---|---|---|
-| Yang | Wiki documentation | Added several Wiki pages and prepared the documentation structure. | Complete the remaining Wiki pages and add testing results when available. |
-| Mohamed | Testing and poster | Helped with testing work and poster-related tasks. | Send final testing results and any bugs found. |
+| Yang | Wiki documentation | Added several Wiki pages and prepared the documentation structure. | Complete final checks and add any missing evidence. |
+| Mohamed | Testing and poster | Helped with testing work and poster-related tasks. | Confirm testing evidence and poster materials are ready. |
 | Jack | Planning, code review, wireframes, and some coding | Helped with planning, review, wireframes, and coding support. | Check final functionality and documentation accuracy. |
-| Thiseas | Main functionality, coding, and UI polishing | Worked on main implementation, final features, and UI improvements. | Finish code, UI fixes, and repository setup. |
+| Thiseas | Main functionality, coding, and UI polishing | Worked on main implementation, final features, and UI improvements. | Finish final code checks, UI fixes, and project setup. |
 
 ---
 
@@ -245,9 +242,9 @@ The main decisions we made during the project were:
 - We used personas and job stories to guide feature planning.
 - We treated food diary, progress tracking, targets, messaging, and recipe features as important features.
 - We used Figma for design planning.
-- We used GitHub for source code and documentation.
-- We used the Zolathon repository to check the final working code.
-- We added final documentation to the main repository Wiki.
+- We used IntelliJ IDEA for coding and development.
+- We used shared project files to organise the final working version.
+- We added final documentation to the project Wiki.
 - We agreed that testing results would only be added after the final site had been tested.
 
 Follow-up Work:
