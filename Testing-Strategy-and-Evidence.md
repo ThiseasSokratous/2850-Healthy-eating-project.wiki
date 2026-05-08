@@ -125,6 +125,8 @@ The unit tests covered several key areas of the project:
 
 These tests were useful because they checked important services that support the main user journeys in the system.
 
+Evidence of unit tests passing: [TestsPassing.pdf](https://github.com/user-attachments/files/27521595/TestsPassing.pdf)
+
 The tests also helped show that different parts of the system were kept separate. For example, one user's favourites should not affect another user's favourites, one client's macro targets should not affect another client's targets, and recipe recommendations should only appear for the correct client.
 
 ---
@@ -142,7 +144,6 @@ The tests checked that:
 - a client can remove a recipe from favourites
 - one user's favourites do not affect another user's favourites list
 
-Evidence of unit tests passing: [TestsPassing.pdf](https://github.com/user-attachments/files/27521595/TestsPassing.pdf)
 
 This testing links to the recipe features used by clients such as Chloe and Balthazar.
 
